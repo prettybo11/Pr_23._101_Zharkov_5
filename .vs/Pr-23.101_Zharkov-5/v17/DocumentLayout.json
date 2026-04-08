@@ -1,0 +1,67 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D1B0DBA-A109-4E6A-8865-842BAE4ECF9C}|Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5.csproj|c:\\users\\79537\\source\\repos\\pr-23.101_zharkov-5\\pr-23.101_zharkov-5\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D1B0DBA-A109-4E6A-8865-842BAE4ECF9C}|Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5.csproj|solutionrelative:pr-23.101_zharkov-5\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D1B0DBA-A109-4E6A-8865-842BAE4ECF9C}|Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5.csproj|C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\pr-23.101_zharkov-5\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6D1B0DBA-A109-4E6A-8865-842BAE4ECF9C}|Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5.csproj|solutionrelative:pr-23.101_zharkov-5\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D1B0DBA-A109-4E6A-8865-842BAE4ECF9C}|Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5.csproj|C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\pr-23.101_zharkov-5\\entity\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{6D1B0DBA-A109-4E6A-8865-842BAE4ECF9C}|Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5.csproj|solutionrelative:pr-23.101_zharkov-5\\entity\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5\\Entity\\Model1.edmx",
+              "RelativeDocumentMoniker": "Pr-23.101_Zharkov-5\\Entity\\Model1.edmx",
+              "ToolTip": "C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5\\Entity\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Pr-23.101_Zharkov-5\\Entity\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-04-08T09:02:50.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Pr-23.101_Zharkov-5\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5\\MainWindow.xaml",
+              "RelativeToolTip": "Pr-23.101_Zharkov-5\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-08T08:50:35.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Pr-23.101_Zharkov-5\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\79537\\source\\repos\\Pr-23.101_Zharkov-5\\Pr-23.101_Zharkov-5\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Pr-23.101_Zharkov-5\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T08:50:34.644Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
